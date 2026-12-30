@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; frame-src https://script.google.com https://*.googleusercontent.com https://accounts.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="כתר השיער">
+<title>כתר השיער</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;height:100%;background:#0c0c0c;color:#f1f1ef;font:16px/1.5 Assistant,Arial,sans-serif;overflow:hidden}
+#app{position:fixed;inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}#app iframe{display:block;width:100%;height:100%;border:0;background:#0c0c0c}
+#splash{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;background:#0c0c0c;padding:24px}#splash img{width:104px;height:104px}#splash h1{margin:6px 0 0;font:400 44px/1.1 "Frank Ruhl Libre","David Libre",David,"Times New Roman",serif;color:#dcb869}#splash p{margin:0;color:#b9b9b6}
+#splash a,button{display:inline-block;font:inherit;font-weight:600;min-height:46px;border-radius:14px;padding:9px 20px;cursor:pointer;text-decoration:none}#splash a{margin-top:10px;color:#141414;background:#cfab5c}
+#install{position:fixed;z-index:5;bottom:calc(12px + env(safe-area-inset-bottom));inset-inline:12px;margin:auto;max-width:460px;background:#161616;border:1px solid #b8913a;border-radius:20px;padding:18px;box-shadow:0 14px 44px #000a}
+#install .t{display:flex;gap:14px;align-items:center}#install img{width:54px;height:54px}#install b{display:block;font-size:18px}#install .t span{color:#c9c9c5;font-size:15px}#install ol{margin:14px 0 0;padding-inline-start:22px}#install li{margin-bottom:6px}
+#install .a{display:flex;gap:10px;margin-top:16px}#yes{flex:1;background:#cfab5c;color:#141414;border:1px solid #cfab5c}#no{background:#161616;color:#f1f1ef;border:1px solid #5a5a5a}button:active{opacity:.75}:focus-visible{outline:2px solid #f0d79b;outline-offset:2px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="splash" role="status"><img src="icon-192.png" alt=""><h1>כתר השיער</h1><p id="msg">טוען את המערכת</p><a id="direct" rel="noopener" hidden>פתיחה ישירה</a></div>
+<div id="install" role="dialog" aria-labelledby="it" hidden><div class="t"><img src="icon-192.png" alt=""><div><b id="it">התקנת האפליקציה</b><span id="is">כתר השיער על המסך שלכם, בלחיצה אחת ובלי שורת כתובת.</span></div></div><ol id="how" hidden></ol><div class="a"><button id="yes">התקנה</button><button id="no">לא עכשיו</button></div></div>
+<noscript>צריך להפעיל JavaScript בדפדפן כדי להיכנס למערכת.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
